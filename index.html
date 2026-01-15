@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>王佳凡优点闯关挑战</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="quiz-container">
+        <div class="header">
+            <h1>王佳凡优点闯关挑战</h1>
+            <div class="progress">
+                <span id="current-question">1</span> / 20
+                <div class="progress-bar">
+                    <div id="progress-fill"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="question-card" id="question-card">
+            <h2 id="question-title">加载中...</h2>
+            <div class="options" id="options-container">
+                <!-- 选项由JS动态生成 -->
+            </div>
+        </div>
+
+        <div class="feedback" id="feedback"></div>
+        <button id="next-btn" class="btn" style="display: none;">下一题</button>
+    </div>
+
+    <div class="result-modal" id="result-modal">
+        <div class="modal-content">
+            <h2>🎉 恭喜通关！</h2>
+            <p>你已完成全部20道关于王佳凡优点的题目</p >
+            <p class="score-text">最终得分：<span id="final-score">0</span> 分</p >
+            <button id="restart-btn" class="btn">重新挑战</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
